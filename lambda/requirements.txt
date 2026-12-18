@@ -8,23 +8,23 @@ annotated-types==0.8.0 \
     --hash=sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7 \
     --hash=sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0
     # via pydantic
-anthropic==2.18.0 \
-    --hash=sha256:5c7b1a48ad364b5f797787baf12996a92e3a4a48b47808f5320944349839722d \
-    --hash=sha256:9e6e8c2bffbaf16176c478156c9063788b60e7f2a6738c190348ea9cbeca3a16
-    # via -r lambda/requirements.in
+anthropic==2.21.0 \
+    --hash=sha256:13c152a918a0e6fb42a0561fa47864634e1a27c5e0a35edcc8de14bba2379f1a \
+    --hash=sha256:dff2d185e8cf2bf31088b2ab5b40db4273ddb4df69b411e48dfd691efd50ca80
+    # via -r ../lambda/requirements.in
 anyio==4.16.0 \
     --hash=sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb \
     --hash=sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026
     # via
     #   anthropic
     #   httpx2
-boto3==1.44.20 \
-    --hash=sha256:265f2d884f19486b4f809183a9d8a495b4f0559b4274bbc05b34466acea50274 \
-    --hash=sha256:9260343800506e8b75026cc2f247f1197bbb47784733eb95f08d1a9bd640c0c2
-    # via -r lambda/requirements.in
-botocore==1.44.23 \
-    --hash=sha256:839b05f77d46b7c2fda003c7274ae55bc3751516ad6213b707abf1687c3a6f4b \
-    --hash=sha256:881ae605df66fd9e45da8c8147ca20807a553bdf253da7432321db5c51b4bac8
+boto3==1.45.0 \
+    --hash=sha256:20f5ccf84e3d75503cd15ecd8a2a4406aed0b2afcacf6fa254c02ca91f8358c1 \
+    --hash=sha256:c21b47cb2a260b9cdd2d873c34c1ce068b2b007a5295017d7f60b579ebeda844
+    # via -r ../lambda/requirements.in
+botocore==1.45.3 \
+    --hash=sha256:b79df35b609a8452267bacc640665f7a6cfe70a40676320cdbad727ec8a0efda \
+    --hash=sha256:c3f8104ab99e0037c8eccd74292c9c1f98ebb466e0f7614055a0bfbcbfcd6dab
     # via
     #   boto3
     #   s3transfer
@@ -336,7 +336,7 @@ lxml==6.2.1 \
 openpyxl==3.1.5 \
     --hash=sha256:5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2 \
     --hash=sha256:cf0e3cf56142039133628b5acffe8ef0c12bc902d2aadd3e0fe5878dc08d1050
-    # via -r lambda/requirements.in
+    # via -r ../lambda/requirements.in
 opentelemetry-api==1.45.2 \
     --hash=sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34 \
     --hash=sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4
@@ -494,7 +494,7 @@ python-dateutil==2.9.0.post0 \
 python-docx==1.2.0 \
     --hash=sha256:3fd478f3250fbbbfd3b94fe1e985955737c145627498896a8a6bf81f4baf66c7 \
     --hash=sha256:7bc9d7b7d8a69c9c02ca09216118c86552704edc23bac179283f2e38f86220ce
-    # via -r lambda/requirements.in
+    # via -r ../lambda/requirements.in
 s3transfer==0.19.3 \
     --hash=sha256:24eb7535804306355e31c952a90022bf5b2f9d760f9a11062c7493a217c08553 \
     --hash=sha256:8326acc3d056d7f7b8a37110c7d2aea41f67e83f6ae79cd3b5fbcca34c726406
