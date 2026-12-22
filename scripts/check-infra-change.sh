@@ -29,7 +29,7 @@ git -C "$REPO_ROOT" worktree add -q --detach "$WORK/head" HEAD
 export AWS_ACCOUNT_ID=123456789012 AWS_REGION=us-east-1 DOMAIN=example.com
 export PARSER_EMAIL_USER=parser NOTIFY_EMAIL=notify@example.com ALLOWED_SENDERS=sender@example.com
 export S3_BUCKET_NAME=example-bucket HOSTED_ZONE_ID=Z0000000000EXAMPLE
-export SSM_API_KEY_PATH=/email-parser/claude-api-key CLAUDE_MODEL=claude-sonnet-5-5
+export SSM_API_KEY_PATH=/email-parser/claude-api-key CLAUDE_MODEL=claude-sonnet-5-6
 export JSII_SILENCE_WARNING_UNTESTED_NODE_VERSION=1
 
 echo "==> Installing the CDK CLI pinned at HEAD..."
