@@ -10,9 +10,9 @@ annotated-types==0.8.0 \
     # via
     #   -c ../lambda/requirements.txt
     #   pydantic
-anthropic==2.21.0 \
-    --hash=sha256:13c152a918a0e6fb42a0561fa47864634e1a27c5e0a35edcc8de14bba2379f1a \
-    --hash=sha256:dff2d185e8cf2bf31088b2ab5b40db4273ddb4df69b411e48dfd691efd50ca80
+anthropic==2.24.0 \
+    --hash=sha256:41f9a0a83715a6eb117717a4050ea7f81e20a9699413bc57de7787f68101425e \
+    --hash=sha256:bb6f35e449a472d7ae2997c4228e4e6b61b88260e0a4f92ac7b1e0e5f63d2c4b
     # via
     #   -c ../lambda/requirements.txt
     #   -r ../lambda/requirements.in
@@ -23,15 +23,15 @@ anyio==4.16.0 \
     #   -c ../lambda/requirements.txt
     #   anthropic
     #   httpx2
-boto3==1.45.0 \
-    --hash=sha256:20f5ccf84e3d75503cd15ecd8a2a4406aed0b2afcacf6fa254c02ca91f8358c1 \
-    --hash=sha256:c21b47cb2a260b9cdd2d873c34c1ce068b2b007a5295017d7f60b579ebeda844
+boto3==1.45.6 \
+    --hash=sha256:273fbfef97ca968fbe2accbaab1ca59ae5a367083ef3ac6d5bd5721e01e4ca14 \
+    --hash=sha256:c74d218881508c21cd38632e5dad9e916b5c6a85527d210fdf8450cc9e399faf
     # via
     #   -c ../lambda/requirements.txt
     #   -r ../lambda/requirements.in
-botocore==1.45.3 \
-    --hash=sha256:b79df35b609a8452267bacc640665f7a6cfe70a40676320cdbad727ec8a0efda \
-    --hash=sha256:c3f8104ab99e0037c8eccd74292c9c1f98ebb466e0f7614055a0bfbcbfcd6dab
+botocore==1.45.8 \
+    --hash=sha256:5f17347946d1d13293c2ffba1b8c3ea614adf7a1e55f15190db1325527f05464 \
+    --hash=sha256:af24fc2f48b7219ebf327d277c0f1be9bced28151f8a3635e98a5c3c8f4f48b6
     # via
     #   -c ../lambda/requirements.txt
     #   boto3
